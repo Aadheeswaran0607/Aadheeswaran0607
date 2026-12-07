@@ -1,56 +1,75 @@
-<h1 align="center">Hi 👋, I'm Aadheeswaran R</h1>
-<h3 align="center">Aspiring Java Full Stack Developer | CSE Graduate</h3>
+<div align="center">
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/aadheeswaran-r">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
-  </a>
-  <a href="https://github.com/Aadheeswaran0607">
-    <img src="https://img.shields.io/badge/GitHub-Profile-black?style=for-the-badge&logo=github" alt="GitHub"/>
-  </a>
-</p>
+# AADHEESWARAN R
 
----
+### Java Full Stack Developer
 
-### 👨‍💻 About Me
+*Code • Build • Innovate*
 
-- 🎓 B.E. Computer Science and Engineering graduate.
-- ☕ Learning and building applications using Java and Spring Boot.
-- 🚀 Interested in Java Backend and Full Stack Development.
-- 💡 Enjoy solving problems and building practical software applications.
-- 🌱 Continuously improving my programming and software development skills.
+Java | Spring Boot | REST APIs | MySQL
 
-### 🛠️ Technical Skills
-
-**Programming:** Java, SQL  
-**Backend:** Spring Boot, REST APIs, Spring Data JPA  
-**Frontend:** HTML, CSS, JavaScript  
-**Database:** MySQL  
-**Tools:** Git, GitHub, IntelliJ IDEA, Postman
-
-### 🚀 Featured Project
-
-#### SafeWalk – Personal Safety Application
-
-A Java full-stack web application designed to help users manage emergency contacts and share their location during emergency situations.
-
-- Java and Spring Boot backend
-- REST API integration
-- MySQL database
-- HTML, CSS and JavaScript frontend
-- Emergency contact management and SOS functionality
-
-🔗 [Live Demo](https://safewalk-production-00b4.up.railway.app)  
-📂 [Source Code](https://github.com/Aadheeswaran0607/Safewalk)
-
-### 🌐 Connect With Me
-
-- LinkedIn: [Aadheeswaran R](https://www.linkedin.com/in/aadheeswaran-r)
-- GitHub: [Aadheeswaran0607](https://github.com/Aadheeswaran0607)
-- Portfolio: [Visit My Portfolio](https://aadheeswaran0607.github.io/Aadheeswaran-portfolio/)
+</div>
 
 ---
 
-<p align="center">
-  <i>Learning, building, and growing as a software developer.</i>
-</p>
+## 👨‍💻 About Me
+
+I'm a B.E. Computer Science and Engineering graduate interested in Java Full Stack Development.
+
+I enjoy building practical web applications, learning backend technologies, and improving my problem-solving skills.
+
+Currently strengthening my knowledge of Java, Spring Boot, SQL, and software development.
+
+## 🛠️ Technical Skills
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/Java-CC8A28?style=for-the-badge&logo=openjdk&logoColor=white"/>
+<img src="https://img.shields.io/badge/Spring_Boot-CC8A28?style=for-the-badge&logo=springboot&logoColor=white"/>
+<img src="https://img.shields.io/badge/SQL-CC8A28?style=for-the-badge&logo=postgresql&logoColor=white"/>
+<img src="https://img.shields.io/badge/MySQL-CC8A28?style=for-the-badge&logo=mysql&logoColor=white"/>
+
+<img src="https://img.shields.io/badge/HTML5-CC8A28?style=for-the-badge&logo=html5&logoColor=white"/>
+<img src="https://img.shields.io/badge/CSS3-CC8A28?style=for-the-badge&logo=css3&logoColor=white"/>
+<img src="https://img.shields.io/badge/JavaScript-CC8A28?style=for-the-badge&logo=javascript&logoColor=white"/>
+
+<img src="https://img.shields.io/badge/Git-CC8A28?style=for-the-badge&logo=git&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-CC8A28?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/IntelliJ_IDEA-CC8A28?style=for-the-badge&logo=intellijidea&logoColor=white"/>
+<img src="https://img.shields.io/badge/Postman-CC8A28?style=for-the-badge&logo=postman&logoColor=white"/>
+
+</div>
+
+## 🚀 Featured Project
+
+### SafeWalk – Personal Safety Application
+
+A Java Full Stack web application designed to help users manage emergency contacts and share location information during emergency situations.
+
+**Technologies:** Java, Spring Boot, Spring Data JPA, MySQL, HTML, CSS, JavaScript.
+
+**Key Features**
+- Emergency contact management.
+- SOS alert functionality.
+- Browser-based location sharing.
+- WhatsApp message generation with location details.
+
+**Note:** WhatsApp opens a prefilled message; the user manually sends it.
+
+🌐 [Live Demo](https://safewalk-production-00b4.up.railway.app)  
+💻 [View Source Code](https://github.com/Aadheeswaran0607/Safewalk)
+
+## 🏗️ Application Architecture
+
+```text
+        Frontend
+     HTML | CSS | JS
+            |
+            v
+       REST APIs
+            |
+            v
+       Spring Boot
+            |
+            v
+          MySQL
