@@ -2,74 +2,110 @@
 
 # AADHEESWARAN R
 
-### Java Full Stack Developer
+### JAVA FULL STACK DEVELOPER
 
-*Code • Build • Innovate*
+**Building Practical Applications | Learning | Growing**
 
-Java | Spring Boot | REST APIs | MySQL
+Java • Spring Boot • REST APIs • MySQL
+
+<p>
+  <a href="https://www.linkedin.com/in/aadheeswaran-r">
+    <img src="https://img.shields.io/badge/LINKEDIN-CONNECT-C8A96A?style=for-the-badge&logo=linkedin&logoColor=black"/>
+  </a>
+  <a href="https://github.com/Aadheeswaran0607">
+    <img src="https://img.shields.io/badge/GITHUB-PROFILE-C8A96A?style=for-the-badge&logo=github&logoColor=black"/>
+  </a>
+</p>
 
 </div>
 
 ---
 
-## 👨‍💻 About Me
+## ABOUT ME
 
-I'm a B.E. Computer Science and Engineering graduate interested in Java Full Stack Development.
+I'm a Computer Science and Engineering graduate interested in Java Full Stack Development.
 
-I enjoy building practical web applications, learning backend technologies, and improving my problem-solving skills.
+I enjoy developing practical web applications and exploring how backend technologies, databases and frontend interfaces work together.
 
-Currently strengthening my knowledge of Java, Spring Boot, SQL, and software development.
+My focus is on strengthening my Java programming fundamentals and building real-world applications using Spring Boot and MySQL.
 
-## 🛠️ Technical Skills
+- 🎓 B.E. Computer Science and Engineering
+- ☕ Interested in Java Backend and Full Stack Development
+- 🚀 Hands-on project experience with Spring Boot and REST APIs
+- 🌱 Continuously improving my software development skills
 
-<div align="center">
+---
 
-<img src="https://img.shields.io/badge/Java-CC8A28?style=for-the-badge&logo=openjdk&logoColor=white"/>
-<img src="https://img.shields.io/badge/Spring_Boot-CC8A28?style=for-the-badge&logo=springboot&logoColor=white"/>
-<img src="https://img.shields.io/badge/SQL-CC8A28?style=for-the-badge&logo=postgresql&logoColor=white"/>
-<img src="https://img.shields.io/badge/MySQL-CC8A28?style=for-the-badge&logo=mysql&logoColor=white"/>
+## TECHNICAL SKILLS
 
-<img src="https://img.shields.io/badge/HTML5-CC8A28?style=for-the-badge&logo=html5&logoColor=white"/>
-<img src="https://img.shields.io/badge/CSS3-CC8A28?style=for-the-badge&logo=css3&logoColor=white"/>
-<img src="https://img.shields.io/badge/JavaScript-CC8A28?style=for-the-badge&logo=javascript&logoColor=white"/>
+### Programming & Backend
 
-<img src="https://img.shields.io/badge/Git-CC8A28?style=for-the-badge&logo=git&logoColor=white"/>
-<img src="https://img.shields.io/badge/GitHub-CC8A28?style=for-the-badge&logo=github&logoColor=white"/>
-<img src="https://img.shields.io/badge/IntelliJ_IDEA-CC8A28?style=for-the-badge&logo=intellijidea&logoColor=white"/>
-<img src="https://img.shields.io/badge/Postman-CC8A28?style=for-the-badge&logo=postman&logoColor=white"/>
+<p>
+<img src="https://img.shields.io/badge/JAVA-C8A96A?style=for-the-badge&logo=openjdk&logoColor=black"/>
+<img src="https://img.shields.io/badge/SPRING_BOOT-C8A96A?style=for-the-badge&logo=springboot&logoColor=black"/>
+<img src="https://img.shields.io/badge/REST_APIs-C8A96A?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/SPRING_DATA_JPA-C8A96A?style=for-the-badge"/>
+</p>
 
-</div>
+### Database
 
-## 🚀 Featured Project
+<p>
+<img src="https://img.shields.io/badge/SQL-C8A96A?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/MYSQL-C8A96A?style=for-the-badge&logo=mysql&logoColor=black"/>
+</p>
 
-### SafeWalk – Personal Safety Application
+### Frontend
+
+<p>
+<img src="https://img.shields.io/badge/HTML5-C8A96A?style=for-the-badge&logo=html5&logoColor=black"/>
+<img src="https://img.shields.io/badge/CSS3-C8A96A?style=for-the-badge&logo=css3&logoColor=black"/>
+<img src="https://img.shields.io/badge/JAVASCRIPT-C8A96A?style=for-the-badge&logo=javascript&logoColor=black"/>
+</p>
+
+### Development Tools
+
+<p>
+<img src="https://img.shields.io/badge/GIT-C8A96A?style=for-the-badge&logo=git&logoColor=black"/>
+<img src="https://img.shields.io/badge/GITHUB-C8A96A?style=for-the-badge&logo=github&logoColor=black"/>
+<img src="https://img.shields.io/badge/INTELLIJ_IDEA-C8A96A?style=for-the-badge&logo=intellijidea&logoColor=black"/>
+<img src="https://img.shields.io/badge/POSTMAN-C8A96A?style=for-the-badge&logo=postman&logoColor=black"/>
+</p>
+
+---
+
+## FEATURED PROJECT
+
+### SafeWalk — Personal Safety Application
 
 A Java Full Stack web application designed to help users manage emergency contacts and share location information during emergency situations.
 
-**Technologies:** Java, Spring Boot, Spring Data JPA, MySQL, HTML, CSS, JavaScript.
-
 **Key Features**
+
 - Emergency contact management.
 - SOS alert functionality.
 - Browser-based location sharing.
 - WhatsApp message generation with location details.
+- Backend REST API integration.
+- MySQL database integration.
 
-**Note:** WhatsApp opens a prefilled message; the user manually sends it.
+**Technology Stack**
 
-🌐 [Live Demo](https://safewalk-production-00b4.up.railway.app)  
-💻 [View Source Code](https://github.com/Aadheeswaran0607/Safewalk)
+`Java` `Spring Boot` `Spring Data JPA` `MySQL` `HTML` `CSS` `JavaScript`
 
-## 🏗️ Application Architecture
+### Application Architecture
 
 ```text
-        Frontend
-     HTML | CSS | JS
+        FRONTEND
+     HTML / CSS / JS
             |
             v
-       REST APIs
+        REST APIs
             |
             v
-       Spring Boot
+       SPRING BOOT
             |
             v
-          MySQL
+     SPRING DATA JPA
+            |
+            v
+          MYSQL
